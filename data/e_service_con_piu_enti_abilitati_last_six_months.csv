@@ -173,13 +173,13 @@ id,name,id,name,eserviceName,producerName,subscribersCount
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,Servizi consultazione Registro Imprese,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",208.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,ACCREDITAMENTO SUAP ED ENTI-TERZI - SUITE DI BLACK-BOX-TEST,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",27.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,"Ministero Giustizia Dlgs 14 -12 gennaio 2019, art. 42 e 367","Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",2.0
-1,Altre Pubbliche Amministrazioni locali,0,Tutte,SSU_SUAP_BO_TO_RI,Unione Dei Comuni Alta Sabina,1.0
-1,Altre Pubbliche Amministrazioni locali,0,Tutte,SSU_SUAP_FO_TO_CU,Unione Dei Comuni Alta Sabina,1.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,I1G - SSU BO to ET,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",2.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,Interoperabilità Portale NaturaItalia semplificazione amm.va,Consorzio di Gestione Amp Torre del Cerrano,2.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,CATALOGO - METADATI,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",4.0
 1,Altre Pubbliche Amministrazioni locali,0,Tutte,CATALOGO - GESTIONE ISTANZA - ENTI TERZI,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura",2.0
-1,Altre Pubbliche Amministrazioni locali,0,Tutte,Interoperatività Portale NaturaItalia,Parco Nazionale Dolomiti Bellunesi,1.0
+1,Altre Pubbliche Amministrazioni locali,0,Tutte,Accreditamento BIM TV EntiTerziSUE - Suite di Black-Box-Test,Consorzio B.I.M. Piave di Treviso,1.0
+1,Altre Pubbliche Amministrazioni locali,0,Tutte,Interoperatività Portale NaturaItalia,Parco Nazionale Arcipelago Toscano,1.0
+1,Altre Pubbliche Amministrazioni locali,0,Tutte,Interoperatività Portale NaturaItalia semplificazione ammini,Ente Parco Nazionale delle Foreste Casentinesi Monte Falterona e Campigna,1.0
 2,Aziende sanitarie locali e Strutture di ricovero,6,Altre Pubbliche Amministrazioni Centrali,,,
 2,Aziende sanitarie locali e Strutture di ricovero,1,Altre Pubbliche Amministrazioni locali,,,
 2,Aziende sanitarie locali e Strutture di ricovero,3,Comuni,,,
@@ -251,15 +251,15 @@ id,name,id,name,eserviceName,producerName,subscribersCount
 3,Comuni,9,Stazioni Appaltanti e Gestori di pubblici servizi,Dati storici del cittadino,Comune di Montebelluna,1.0
 3,Comuni,10,Università e AFAM,,,
 3,Comuni,0,Tutte,SUAP Ente Terzo To Back Office,Comune di Lavello,2.0
-3,Comuni,0,Tutte,Interoperabilità tra AOO,Comune di Cerreto di Spoleto,1.0
-3,Comuni,0,Tutte,SUAP Ente Terzo To Back Office,Comune di Forenza,1.0
+3,Comuni,0,Tutte,SSU_SUAP_BO_TO_ET,Comune di Montelibretti,1.0
+3,Comuni,0,Tutte,SSU_SUAP_ET_TO_BO,Comune di Nerola,1.0
+3,Comuni,0,Tutte,Interoperabilità protocollo tra AOO,Comune di Remanzacco,1.0
 3,Comuni,0,Tutte,Scheda anagrafica,Comune di Brescia,2.0
 3,Comuni,0,Tutte,WAAS-SIUSS-Alimentazione,Comune di Rio,2.0
 3,Comuni,0,Tutte,Interoperatività Portale NaturaItalia,Comune di Villasimius,2.0
-3,Comuni,0,Tutte,Incidenti,Comune di Trento,1.0
 3,Comuni,0,Tutte,Welfare as a Service per i Comuni - (WaaS per i Comuni),Comune di Tivoli,2.0
-3,Comuni,0,Tutte,Consultazione Flussi SIUSS - WaaS,Comune di Lugnano In Teverina,1.0
-3,Comuni,0,Tutte,Interoperatività Portale NaturaItalia semplificazione amm.,Comune di Bergeggi,1.0
+3,Comuni,0,Tutte,Interoperabilità tra AOO,Comune di Madone,1.0
+3,Comuni,0,Tutte,L’e-service ricerca le gare e gli appalti,Comune di Bologna,1.0
 4,Enti Nazionali di Previdenza ed Assistenza Sociale,6,Altre Pubbliche Amministrazioni Centrali,,,
 4,Enti Nazionali di Previdenza ed Assistenza Sociale,1,Altre Pubbliche Amministrazioni locali,Consultazione DURC,Istituto Nazionale Previdenza Sociale - INPS,6.0
 4,Enti Nazionali di Previdenza ed Assistenza Sociale,1,Altre Pubbliche Amministrazioni locali,Consultazione Attestazione ISEE,Istituto Nazionale Previdenza Sociale - INPS,6.0
@@ -356,8 +356,8 @@ id,name,id,name,eserviceName,producerName,subscribersCount
 6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Consumo del suolo,Istituto Superiore per la Protezione e la Ricerca Ambientale,2.0
 6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Campi ElettroMagnetici (CEM),Istituto Superiore per la Protezione e la Ricerca Ambientale,2.0
 6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Indicatori climatici,Istituto Superiore per la Protezione e la Ricerca Ambientale,2.0
-6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Rendis,Istituto Superiore per la Protezione e la Ricerca Ambientale,1.0
-6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Ecosistemi urbani - Spazi verdi,Istituto Superiore per la Protezione e la Ricerca Ambientale,1.0
+6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Ecosistemi - Aree edificate,Istituto Superiore per la Protezione e la Ricerca Ambientale,1.0
+6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Ecosistemi fluviali,Istituto Superiore per la Protezione e la Ricerca Ambientale,1.0
 6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Invio permessi di costruire,Istituto Nazionale di Statistica - ISTAT,2.0
 6,Altre Pubbliche Amministrazioni Centrali,0,Tutte,Pollini,Istituto Superiore per la Protezione e la Ricerca Ambientale,2.0
 7,Regioni e Province Autonome,6,Altre Pubbliche Amministrazioni Centrali,Consultazione Atti di Dissesto,Regione Toscana,1.0
@@ -393,14 +393,14 @@ id,name,id,name,eserviceName,producerName,subscribersCount
 7,Regioni e Province Autonome,10,Università e AFAM,,,
 7,Regioni e Province Autonome,0,Tutte,Consultazione Atti di Dissesto,Regione Toscana,2.0
 7,Regioni e Province Autonome,0,Tutte,Consultazione Interventi di Dissesto,Regione Toscana,2.0
-7,Regioni e Province Autonome,0,Tutte,SACER - Ricerca Unità Documentarie,Regione Emilia-Romagna,1.0
-7,Regioni e Province Autonome,0,Tutte,[RVE] Invio Comunicazioni Obbligatorie - UNILAV,Regione del Veneto,1.0
-7,Regioni e Province Autonome,0,Tutte,Invio foglio notifica Tavolare,Regione Autonoma Friuli-Venezia Giulia,1.0
-7,Regioni e Province Autonome,0,Tutte,Ricezione Comunicazioni Obbligatorie - Unilav,Regione Puglia,1.0
-7,Regioni e Province Autonome,0,Tutte,IT-Wallet - Iscrizione collegio consultivo tecnico,Regione Marche,1.0
-7,Regioni e Province Autonome,0,Tutte,IT-Wallet - Attestato di Guida Alpina Primo Livello,Regione Marche,1.0
-7,Regioni e Province Autonome,0,Tutte,IT-Wallet - Attestato di Esperto Comunicazione e Marketing,Regione Marche,1.0
-7,Regioni e Province Autonome,0,Tutte,IT Wallet - Attestato di Accompagnatore Turistico,Regione Marche,1.0
+7,Regioni e Province Autonome,0,Tutte,SACER - Organizzazioni abilitate,Regione Emilia-Romagna,1.0
+7,Regioni e Province Autonome,0,Tutte,Ricezione Comunicazioni Obbligatorie - UniSomm,Regione Puglia,1.0
+7,Regioni e Province Autonome,0,Tutte,[RVE] Invio Comunicazioni Obbligatorie - VARDATORI,Regione del Veneto,1.0
+7,Regioni e Province Autonome,0,Tutte,Ricezione Comunicazioni Obbligatorie - UNILAV – Regione VDA,Regione Autonoma Valle D'Aosta,1.0
+7,Regioni e Province Autonome,0,Tutte,Creazione EAA Medico SSR – IT-Wallet,Regione Umbria,1.0
+7,Regioni e Province Autonome,0,Tutte,Certificato Formaz. Professionale - Obiettivi,Regione Siciliana,1.0
+7,Regioni e Province Autonome,0,Tutte,Creazione EAA Contenimento Storno – IT-Wallet,Regione Umbria,1.0
+7,Regioni e Province Autonome,0,Tutte,Creazione EAA Operatore Socio Sanitario – IT-Wallet,Regione Umbria,1.0
 8,Scuole,6,Altre Pubbliche Amministrazioni Centrali,,,
 8,Scuole,1,Altre Pubbliche Amministrazioni locali,,,
 8,Scuole,3,Comuni,Anagrafe Alunni,ISTITUTO COMPRENSIVO - SAN MARTINO SICCOMARIO,1.0
@@ -451,7 +451,7 @@ id,name,id,name,eserviceName,producerName,subscribersCount
 9,Stazioni Appaltanti e Gestori di pubblici servizi,0,Tutte,Coordinamento permessi enti locali - SINFI,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A.""",3.0
 9,Stazioni Appaltanti e Gestori di pubblici servizi,0,Tutte,Consultazione edifici Broadband Ready - SINFI,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A.""",2.0
 9,Stazioni Appaltanti e Gestori di pubblici servizi,0,Tutte,Consultazione statistiche infrastrutturali - SINFI,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A.""",2.0
-9,Stazioni Appaltanti e Gestori di pubblici servizi,0,Tutte,Validazione numeri civici - SINFI,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A.""",1.0
+9,Stazioni Appaltanti e Gestori di pubblici servizi,0,Tutte,Gestione e consultazione foto georeferenziate - SINFI,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A.""",1.0
 10,Università e AFAM,6,Altre Pubbliche Amministrazioni Centrali,Consultazione titoli accademici (IFS03),Universita' degli Studi di Milano - Bicocca,4.0
 10,Università e AFAM,6,Altre Pubbliche Amministrazioni Centrali,Consultazione titoli accademici (IFS03),Alma Mater Studiorum - Universita' di Bologna,2.0
 10,Università e AFAM,6,Altre Pubbliche Amministrazioni Centrali,Consultazione titoli accademici (IFS03),Universita' degli Studi di Trieste,1.0

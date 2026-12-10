@@ -6,9 +6,9 @@ id,name,count,producerName
 0,Totale,8.0,Istituto Superiore per la Protezione e la Ricerca Ambientale
 0,Totale,14.0,Regione Marche
 0,Totale,19.0,Accademia Belle Arti di Napoli
-0,Totale,20.0,Ministero del Lavoro e delle Politiche Sociali
-0,Totale,22.0,Regione Lombardia
+0,Totale,19.0,Ministero del Lavoro e delle Politiche Sociali
 0,Totale,22.0,Ministero delle infrastrutture e dei trasporti
+0,Totale,22.0,Regione Lombardia
 1,Altre Pubbliche Amministrazioni locali,1.0,Ente Parco Nazionale del Vesuvio
 1,Altre Pubbliche Amministrazioni locali,1.0,"Parco Nazionale del Cilento, Vallo di Diano e Alburni"
 1,Altre Pubbliche Amministrazioni locali,1.0,Parco Nazionale Valgrande
@@ -22,6 +22,7 @@ id,name,count,producerName
 2,Aziende sanitarie locali e Strutture di ricovero,1.0,Azienda Sanitaria Locale Roma 1
 2,Aziende sanitarie locali e Strutture di ricovero,2.0,Azienda Ospedaliera Dei Colli
 2,Aziende sanitarie locali e Strutture di ricovero,3.0,Azienda Sanitaria Locale di Salerno
+3,Comuni,3.0,Comune di Partinico
 3,Comuni,3.0,Comune di Monreale
 3,Comuni,3.0,Comune di Cadeo
 3,Comuni,4.0,Comune di Lavello
@@ -29,7 +30,6 @@ id,name,count,producerName
 3,Comuni,6.0,Comune di Cerveteri
 3,Comuni,6.0,Comune di Gallicano nel Lazio
 3,Comuni,6.0,Comune di Rocca D'Arce
-3,Comuni,6.0,Comune di Montelibretti
 3,Comuni,6.0,Comune di San Vito Romano
 3,Comuni,6.0,Comune di Favara
 4,Enti Nazionali di Previdenza ed Assistenza Sociale,7.0,Istituto Nazionale Previdenza Sociale - INPS
@@ -68,5 +68,5 @@ id,name,count,producerName
 12,Pubbliche Amministrazioni Centrali,5.0,Ministero della Giustizia
 12,Pubbliche Amministrazioni Centrali,5.0,Ministero dell'Interno
 12,Pubbliche Amministrazioni Centrali,6.0,Agenzia delle Entrate
-12,Pubbliche Amministrazioni Centrali,20.0,Ministero del Lavoro e delle Politiche Sociali
+12,Pubbliche Amministrazioni Centrali,19.0,Ministero del Lavoro e delle Politiche Sociali
 12,Pubbliche Amministrazioni Centrali,22.0,Ministero delle infrastrutture e dei trasporti

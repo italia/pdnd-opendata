@@ -1,14 +1,14 @@
 id,name,count,producerName
+0,Totale,6.0,Comune di San Vito Romano
+0,Totale,6.0,Comune di Rocca D'Arce
 0,Totale,6.0,Provincia di Campobasso
 0,Totale,7.0,Istituto Musicale Pareggiato della Valle D'Aosta
 0,Totale,7.0,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura"
-0,Totale,7.0,Istituto Superiore per la Protezione e la Ricerca Ambientale
 0,Totale,10.0,Istituto Nazionale Previdenza Sociale - INPS
 0,Totale,14.0,Regione Marche
-0,Totale,19.0,Accademia Belle Arti di Napoli
+0,Totale,18.0,Accademia Belle Arti di Napoli
 0,Totale,19.0,Ministero del Lavoro e delle Politiche Sociali
 0,Totale,22.0,Ministero delle infrastrutture e dei trasporti
-0,Totale,22.0,Regione Lombardia
 1,Altre Pubbliche Amministrazioni locali,1.0,Ente Parco Nazionale del Vesuvio
 1,Altre Pubbliche Amministrazioni locali,1.0,"Parco Nazionale del Cilento, Vallo di Diano e Alburni"
 1,Altre Pubbliche Amministrazioni locali,1.0,Parco Nazionale Valgrande
@@ -20,8 +20,8 @@ id,name,count,producerName
 1,Altre Pubbliche Amministrazioni locali,6.0,Unione Dei Comuni Alta Sabina
 1,Altre Pubbliche Amministrazioni locali,7.0,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura"
 2,Aziende sanitarie locali e Strutture di ricovero,1.0,Azienda Sanitaria Locale Roma 1
+2,Aziende sanitarie locali e Strutture di ricovero,2.0,Azienda Sanitaria Locale di Salerno
 2,Aziende sanitarie locali e Strutture di ricovero,2.0,Azienda Ospedaliera Dei Colli
-2,Aziende sanitarie locali e Strutture di ricovero,3.0,Azienda Sanitaria Locale di Salerno
 3,Comuni,3.0,Comune di Partinico
 3,Comuni,3.0,Comune di Monreale
 3,Comuni,3.0,Comune di Cadeo
@@ -42,7 +42,7 @@ id,name,count,producerName
 6,Altre Pubbliche Amministrazioni Centrali,1.0,Federazione Ordini Farmacisti Italiani
 6,Altre Pubbliche Amministrazioni Centrali,4.0,FEDERAZIONE NAZIONALE DEGLI ORDINI DEI BIOLOGI
 6,Altre Pubbliche Amministrazioni Centrali,5.0,Agenzia Italiana del Farmaco - AIFA
-6,Altre Pubbliche Amministrazioni Centrali,7.0,Istituto Superiore per la Protezione e la Ricerca Ambientale
+7,Regioni e Province Autonome,1.0,Regione Campania
 7,Regioni e Province Autonome,1.0,Regione Piemonte
 7,Regioni e Province Autonome,1.0,Regione Basilicata
 7,Regioni e Province Autonome,2.0,Regione Autonoma della Sardegna
@@ -52,12 +52,11 @@ id,name,count,producerName
 7,Regioni e Province Autonome,5.0,Provincia Autonoma di Bolzano
 7,Regioni e Province Autonome,5.0,Regione Siciliana
 7,Regioni e Province Autonome,14.0,Regione Marche
-7,Regioni e Province Autonome,22.0,Regione Lombardia
 8,Scuole,,
 9,Stazioni Appaltanti e Gestori di pubblici servizi,6.0,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A."""
 10,Università e AFAM,2.0,Universita' degli Studi di Messina
 10,Università e AFAM,7.0,Istituto Musicale Pareggiato della Valle D'Aosta
-10,Università e AFAM,19.0,Accademia Belle Arti di Napoli
+10,Università e AFAM,18.0,Accademia Belle Arti di Napoli
 11,Enti privati,2.0,AMBITO S.R.L.
 12,Pubbliche Amministrazioni Centrali,1.0,Scuola Nazionale dell'Amministrazione
 12,Pubbliche Amministrazioni Centrali,2.0,Autorita' Nazionale Anticorruzione - A.N.AC.

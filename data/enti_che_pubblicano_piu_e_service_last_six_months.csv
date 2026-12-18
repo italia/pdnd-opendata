@@ -1,12 +1,12 @@
 id,name,count,producerName
-0,Totale,6.0,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A."""
-0,Totale,6.0,Comune di San Vito Romano
+0,Totale,6.0,Provincia di Campobasso
+0,Totale,7.0,Agenzia delle Entrate
 0,Totale,7.0,Istituto Musicale Pareggiato della Valle D'Aosta
 0,Totale,7.0,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura"
 0,Totale,8.0,Istituto Nazionale Previdenza Sociale - INPS
 0,Totale,9.0,Conservatorio Statale di Musica Cesare Pollini
-0,Totale,14.0,Regione Marche
-0,Totale,15.0,Accademia Belle Arti di Napoli
+0,Totale,10.0,Ministero della Giustizia
+0,Totale,12.0,Accademia Belle Arti di Napoli
 0,Totale,19.0,Ministero del Lavoro e delle Politiche Sociali
 0,Totale,22.0,Ministero delle infrastrutture e dei trasporti
 1,Altre Pubbliche Amministrazioni locali,1.0,Parco Nazionale Dolomiti Bellunesi
@@ -19,17 +19,16 @@ id,name,count,producerName
 1,Altre Pubbliche Amministrazioni locali,1.0,Ente Parco Nazionale delle Foreste Casentinesi Monte Falterona e Campigna
 1,Altre Pubbliche Amministrazioni locali,6.0,Unione Dei Comuni Alta Sabina
 1,Altre Pubbliche Amministrazioni locali,7.0,"Unione Italiana delle Camere di Commercio Industria, Artigianato e Agricoltura"
-2,Aziende sanitarie locali e Strutture di ricovero,2.0,Azienda Sanitaria Locale di Salerno
-2,Aziende sanitarie locali e Strutture di ricovero,2.0,Azienda Ospedaliera Dei Colli
+2,Aziende sanitarie locali e Strutture di ricovero,,
+3,Comuni,2.0,comune di misiliscemi
+3,Comuni,2.0,Comune di Samatzai
+3,Comuni,2.0,Comune di Linguaglossa
 3,Comuni,2.0,Comune di Vaprio d'Adda
 3,Comuni,2.0,Comune di Ustica
 3,Comuni,3.0,Comune di Partinico
 3,Comuni,3.0,Comune di Monreale
 3,Comuni,3.0,Comune di Cadeo
 3,Comuni,4.0,Comune di Lavello
-3,Comuni,6.0,Comune di Gallicano nel Lazio
-3,Comuni,6.0,Comune di Rocca D'Arce
-3,Comuni,6.0,Comune di San Vito Romano
 3,Comuni,6.0,Comune di Favara
 4,Enti Nazionali di Previdenza ed Assistenza Sociale,8.0,Istituto Nazionale Previdenza Sociale - INPS
 5,Province e Città Metropolitane,2.0,Citta' Metropolitana di Milano
@@ -42,21 +41,21 @@ id,name,count,producerName
 6,Altre Pubbliche Amministrazioni Centrali,5.0,Agenzia Italiana del Farmaco - AIFA
 6,Altre Pubbliche Amministrazioni Centrali,6.0,Federazione Nazionale degli Ordini dei Medici Chirurghi e degli Odontoiatri
 7,Regioni e Province Autonome,1.0,Regione Campania
+7,Regioni e Province Autonome,1.0,Regione Marche
 7,Regioni e Province Autonome,1.0,Regione Piemonte
 7,Regioni e Province Autonome,1.0,Regione Basilicata
 7,Regioni e Province Autonome,2.0,Regione Autonoma della Sardegna
 7,Regioni e Province Autonome,2.0,Regione Toscana
+7,Regioni e Province Autonome,2.0,Provincia Autonoma di Bolzano
 7,Regioni e Province Autonome,3.0,Regione Puglia
 7,Regioni e Province Autonome,4.0,Regione del Veneto
-7,Regioni e Province Autonome,5.0,Provincia Autonoma di Bolzano
 7,Regioni e Province Autonome,5.0,Regione Siciliana
-7,Regioni e Province Autonome,14.0,Regione Marche
 8,Scuole,,
 9,Stazioni Appaltanti e Gestori di pubblici servizi,6.0,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A."""
 10,Università e AFAM,2.0,Universita' degli Studi di Messina
 10,Università e AFAM,7.0,Istituto Musicale Pareggiato della Valle D'Aosta
 10,Università e AFAM,9.0,Conservatorio Statale di Musica Cesare Pollini
-10,Università e AFAM,15.0,Accademia Belle Arti di Napoli
+10,Università e AFAM,12.0,Accademia Belle Arti di Napoli
 11,Enti privati,2.0,AMBITO S.R.L.
 12,Pubbliche Amministrazioni Centrali,1.0,Agenzia delle Dogane e dei Monopoli
 12,Pubbliche Amministrazioni Centrali,1.0,Scuola Nazionale dell'Amministrazione
@@ -64,7 +63,7 @@ id,name,count,producerName
 12,Pubbliche Amministrazioni Centrali,2.0,Ministero dell'istruzione e del merito
 12,Pubbliche Amministrazioni Centrali,2.0,"DPP - Dipartimento per l'amministrazione generale, per le politiche del personale dell'amministrazione civile e per le risorse strumentali e finanziarie - Ministero dell'Interno"
 12,Pubbliche Amministrazioni Centrali,5.0,Ministero dell'Interno
-12,Pubbliche Amministrazioni Centrali,6.0,Agenzia delle Entrate
-12,Pubbliche Amministrazioni Centrali,6.0,Ministero della Giustizia
+12,Pubbliche Amministrazioni Centrali,7.0,Agenzia delle Entrate
+12,Pubbliche Amministrazioni Centrali,10.0,Ministero della Giustizia
 12,Pubbliche Amministrazioni Centrali,19.0,Ministero del Lavoro e delle Politiche Sociali
 12,Pubbliche Amministrazioni Centrali,22.0,Ministero delle infrastrutture e dei trasporti

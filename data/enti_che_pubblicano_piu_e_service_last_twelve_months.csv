@@ -1,4 +1,5 @@
 id,name,count,producerName
+0,Totale,16,Regione Calabria
 0,Totale,17,Regione Basilicata
 0,Totale,18,Regione Siciliana
 0,Totale,19,Regione Puglia
@@ -8,7 +9,6 @@ id,name,count,producerName
 0,Totale,30,Istituto Nazionale Previdenza Sociale - INPS
 0,Totale,44,Ministero del Lavoro e delle Politiche Sociali
 0,Totale,45,Accademia Belle Arti di Napoli
-0,Totale,46,Regione Marche
 1,Altre Pubbliche Amministrazioni locali,1,Ente Autonomo Parco Nazionale d' Abruzzo Lazio e  Molise
 1,Altre Pubbliche Amministrazioni locali,1,Ente Parco Nazionale Gran Paradiso
 1,Altre Pubbliche Amministrazioni locali,1,A.I.P.E.S. Associazione Intercomunale per Esercizio Sociale - Consorzio per I Servizi alla Persona
@@ -63,13 +63,13 @@ id,name,count,producerName
 7,Regioni e Province Autonome,15,Regione Abruzzo
 7,Regioni e Province Autonome,16,Regione Molise
 7,Regioni e Province Autonome,16,Regione Campania
+7,Regioni e Province Autonome,16,Regione Marche
 7,Regioni e Province Autonome,16,Regione Calabria
 7,Regioni e Province Autonome,17,Regione Basilicata
 7,Regioni e Province Autonome,18,Regione Siciliana
 7,Regioni e Province Autonome,19,Regione Puglia
 7,Regioni e Province Autonome,22,Regione Lombardia
 7,Regioni e Province Autonome,24,Regione Toscana
-7,Regioni e Province Autonome,46,Regione Marche
 8,Scuole,1,ISTITUTO COMPRENSIVO - SAN MARTINO SICCOMARIO
 9,Stazioni Appaltanti e Gestori di pubblici servizi,1,SOCIETA' ACQUA LODIGIANA S.R.L. O PIU' BREVEMENTE S.A.L. S.R.L.
 9,Stazioni Appaltanti e Gestori di pubblici servizi,13,"INFRASTRUTTURE E TELECOMUNICAZIONI PER L'ITALIA S.P.A IN FORMA ABBREVIATA ""INFRATEL ITALIA S.P.A."""
@@ -83,7 +83,7 @@ id,name,count,producerName
 10,Università e AFAM,9,Conservatorio Statale di Musica Cesare Pollini
 10,Università e AFAM,45,Accademia Belle Arti di Napoli
 11,Enti privati,2,AMBITO S.R.L.
-12,Pubbliche Amministrazioni Centrali,2,Agenzia per L'Italia Digitale
+12,Pubbliche Amministrazioni Centrali,2,"DPP - Dipartimento per l'amministrazione generale, per le politiche del personale dell'amministrazione civile e per le risorse strumentali e finanziarie - Ministero dell'Interno"
 12,Pubbliche Amministrazioni Centrali,4,Autorita' Nazionale Anticorruzione - A.N.AC.
 12,Pubbliche Amministrazioni Centrali,5,Ministero dell'istruzione e del merito
 12,Pubbliche Amministrazioni Centrali,5,MINISTERO DELL'UNIVERSITA' E DELLA RICERCA
